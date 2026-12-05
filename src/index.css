@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #FAF3E8;
+  --bg-cream-card: #FFFDF8;
+  --bg-cream-muted: #F2E6D5;
+  --ink-charcoal: #1C1917;
+  --ink-muted: #57534E;
+  --crimson-deep: #8B1E24;
+  --crimson-hover: #70151A;
+  --crimson-soft: #F9EAEA;
+  --border-warm: #E3D3BE;
+  --brass-accent: #9A6B16;
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--ink-charcoal);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Bricolage Grotesque", "Plus Jakarta Sans", sans-serif;
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.korean-lattice-bg {
+  background-color: var(--bg-cream);
+  background-image: radial-gradient(rgba(139, 30, 36, 0.055) 1px, transparent 1px),
+    radial-gradient(rgba(28, 25, 23, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

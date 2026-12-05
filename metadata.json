@@ -1,0 +1,6 @@
+{
+  "name": "The Hidden Story of Gosa",
+  "description": "An interactive storybook and Myth or Fact quiz teaching international students and visitors the hidden meaning of putting money into a pig’s mouth during Korean Gosa rituals, plus three English idioms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
